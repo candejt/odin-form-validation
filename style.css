@@ -1,0 +1,37 @@
+
+body{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+form{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.form-control-input{
+    display: flex;
+    flex-direction: column;
+}
+input:user-invalid{
+    border: 2px solid #900;
+    background-color: #fdd;
+}
+input:user-valid{
+    border: 2px solid green;
+}
+.error{
+    width: 100%;
+    padding: 0;
+    font-size: 0.8rem;
+    color: white;
+    background-color: #900;
+    border-radius: 0 0 5px 5 px;
+    display: none;
+}
+.error.active{
+    display: block;
+    padding: 0.3rem;
+}
